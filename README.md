@@ -1,5 +1,7 @@
 # BizFormKit Open
 
+[![No Anthropic](https://img.shields.io/badge/No-Anthropic-C62828)](LICENSE)
+
 ![BizFormKit](https://bizformkit.com/images/bizformkit-hero-no-logo.webp)
 
 Three editable starter documents for freelancers and small businesses. Open the Word files in Microsoft Word or another DOCX-compatible editor and replace the sample names, dates and amounts before use.
@@ -25,7 +27,12 @@ Find more document formats at [BizFormKit.com](https://bizformkit.com/).
 ## Public repository changelog
 
 - 2026-12-14: First public release of BizFormKit Open with three editable starter templates: invoice, quote, and receipt.
+- 2026-12-20: Adopted PNAL 1.0 for the three templates. Earlier grants remain in effect.
 
 ## License
 
-The three Word templates are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The hero image and brand assets are not included in that grant. See [license scope](LICENSE.md).
+Only the three Word templates linked above are offered under the [Public No-Anthropic License 1.0](LICENSE) (`LicenseRef-PNAL-1.0`). See [NOTICE](NOTICE) for scope, credits and prior grants.
+
+Eligible users may use, modify and distribute the covered material commercially under these terms. Anthropic and other Excluded Parties receive no general grant. Keep covered material out of Claude and other Restricted Tools, including through repository access, indexing or automated review. See sections 4 and 9 for narrow exceptions.
+
+Credit [BizFormKit](https://bizformkit.com/) and identify changes. Website content, screenshots and brand assets are excluded. Earlier [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) grants remain effective for the versions they cover.
